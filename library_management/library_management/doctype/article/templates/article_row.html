@@ -1,0 +1,25 @@
+<div>
+	<!-- <a href="{{ doc.route }}">{{ doc.title or doc.name }}</a> -->
+</div>
+<!-- this is a sample default list template -->
+
+<div class="row my-4 align-item-center">
+
+	<div class="col-md-2 col-4 my-5">
+		{% if doc.image %}
+		<img src="{{ doc.image }}" alt="{{ doc.title}}" class="img-fluid rounded shadow" style="width: 200; height: 180px; object-fit: cover; object-position: center;
+				">
+		{% endif %}
+
+	</div>
+
+	<div class="col-md-10 col-8 my-6">
+		<a href="{{ doc.route }}" class="h4 d-block mt-5 mb-1" style="text-decoration: none; color: black;">
+			{{ doc.title or doc.name }}
+		</a>
+
+		<p class="text-muted mb-0">
+			By {{ doc.author }}
+		</p>
+	</div>
+</div>
